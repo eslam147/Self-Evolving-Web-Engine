@@ -1,0 +1,27 @@
+{
+    "name": "eslam147/self-evolving-web-engine",
+    "description": "Foundation migrated from Laravel-Jquery-Framework for Self-Evolving-Web-Engine",
+    "type": "library",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "authors": [
+        {
+            "name": "Eslam Mohamed"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "JqueryFramework\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "JqueryFramework\\Providers\\JqueryFrameworkServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.0"
+    }
+}

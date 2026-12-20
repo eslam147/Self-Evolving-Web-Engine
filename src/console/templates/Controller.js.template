@@ -1,0 +1,168 @@
+import Controller from '../../../../Jquery-Framework/scripts/Controller.js';
+
+class {{CLASS_NAME}} extends Controller
+{
+    selector()
+    {
+        return '{{SELECTOR}}';
+    }
+
+    /* ================= Form Events ================= */
+
+    submit() {
+
+    }
+    reset() {
+
+    }
+
+    /* ================= Input Events ================= */
+
+    change() {
+
+    }
+    input() {
+
+    }
+    blur() {
+
+    }
+    focus() {
+
+    }
+    focusin() {
+
+    }
+    focusout() {
+
+    }
+    select() {
+
+    }
+    invalid() {
+
+    }
+
+    /* ================= Mouse Events ================= */
+
+    click() {
+
+    }
+    dblclick() {
+
+    }
+    contextmenu() {
+
+    }
+    mouseenter() {
+
+    }
+    mouseleave() {
+
+    }
+    mouseover() {
+
+    }
+    mouseout() {
+
+    }
+    mousedown() {
+
+    }
+    mouseup() {
+
+    }
+    mousemove() {
+
+    }
+    wheel() {
+
+    }
+
+    /* ================= Keyboard Events ================= */
+
+    keyup() {
+
+    }
+    keydown() {
+
+    }
+    keypress() {
+
+    }
+
+    /* ================= Touch Events ================= */
+
+    touchstart() {
+
+    }
+    touchend() {
+
+    }
+    touchmove() {
+
+    }
+    touchcancel() {
+
+    }
+
+    /* ================= Drag & Drop Events ================= */
+
+    drag() {
+
+    }
+    dragstart() {
+
+    }
+    dragend() {
+
+    }
+    dragover() {
+
+    }
+    dragenter() {
+
+    }
+    dragleave() {
+
+    }
+    drop() {
+
+    }
+
+    /* ================= Window / Document Events ================= */
+
+    scroll() {
+
+    }
+    resize() {
+
+    }
+    load() {
+
+    }
+    beforeunload() {
+
+    }
+    error() {
+
+    }
+
+    /* ================= Media Events ================= */
+
+    play() {
+
+    }
+    pause() {
+
+    }
+    ended() {
+
+    }
+    volumechange() {
+
+    }
+    timeupdate() {
+
+    }
+}
